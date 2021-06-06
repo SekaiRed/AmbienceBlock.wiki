@@ -1,0 +1,2 @@
+There may be times where you wanna play an ambient sound that has multiple variations that are setup in the `sounds.json`.<br />
+If you wanna loop the sound but don't want the loop to be stuck on the same variation then you can use the [Delay Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Delay-Tab) with a delay of 0, the sound will keep playing and pick a different variation every single time.
