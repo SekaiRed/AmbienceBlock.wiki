@@ -15,5 +15,16 @@ The volume and pitch the sound should play at.
 ## Fade in and out
 The amount of ticks before the sound finishes fading in or out (the sound will stop instantly with a fade out value of 0, otherwise it continues for a bit)
 ## Using priority
-This tile should care about the priority system.
+Sets whether or not this tile should care about the priority system.
 This opens up the Priority Tab.
+## Using condition
+Sets whether or not this tile has conditions to able to play.
+This opens up the Condition Tab.
+## Using delay
+Only appears when the type is set to ambient.
+Sets whether or not this tile will wait a certain amount of time before playing once.
+This opens up the Delay Tab.
+## Should fuse
+Only appears when the type is set to music.
+Sets whether or not this tile will fuse with other similar tiles.
+This opens up the Condition Tab.
