@@ -1,3 +1,3 @@
 * [Home](https://github.com/SekaiRed/AmbienceBlock/wiki/Home)
-# **Tabs**
+### Tabs
 * [Main Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Main-Tab)
