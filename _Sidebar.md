@@ -1,0 +1,1 @@
+[Main Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Main-Tab)
