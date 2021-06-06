@@ -14,3 +14,6 @@ You can only choose between ambient and music, ambient let's you use delay and m
 The volume and pitch the sound should play at.
 ## Fade in and out
 The amount of ticks before the sound finishes fading in or out (the sound will stop instantly with a fade out value of 0, otherwise it continues for a bit)
+## Using priority
+This tile should care about the priority system.
+This opens up the Priority Tab.
