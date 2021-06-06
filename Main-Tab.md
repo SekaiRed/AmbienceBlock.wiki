@@ -9,6 +9,7 @@ Which Minecraft default sound category should it belong to?
 ## Type
 Which type is the sound?
 You can only choose between ambient and music, ambient let's you use delay and music let's you fuse and play an intro/outro.
+This opens up the Music Tab when the selection is music.
 (default : ambient)
 ## Volume and Pitch
 The volume and pitch the sound should play at.
