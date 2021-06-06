@@ -10,3 +10,7 @@ Which Minecraft default sound category should it belong to?
 Which type is the sound?
 You can only choose between ambient and music, ambient let's you use delay and music let's you fuse and play an intro/outro.
 (default : ambient)
+## Volume and Pitch
+The volume and pitch the sound should play at.
+## Fade in and out
+The amount of ticks before the sound finishes fading in or out (the sound will stop instantly with a fade out value of 0, otherwise it continues for a bit)
