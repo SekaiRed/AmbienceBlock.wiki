@@ -14,7 +14,7 @@ This opens up the Music Tab when the selection is music.
 ## Volume and Pitch
 The volume and pitch the sound should play at.
 ## Fade in and out
-The amount of ticks before the sound finishes fading in or out (the sound will stop instantly with a fade out value of 0, otherwise it continues for a bit)
+The amount of ticks before the sound finishes fading in or out (the sound will stop instantly with a fade out value of 0, otherwise it continues for a bit before actually stopping)
 ## Using priority
 Sets whether or not this tile should care about the priority system.
 This opens up the Priority Tab.
