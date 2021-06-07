@@ -1,0 +1,3 @@
+Everytime you enter the area where a block can start playing the sound will start from the begining.<br />
+With music this works fine but if the sound is based on something natural (eg : wind, forest, birds..) it might sound out of place to always start at the same point.<br />
+You need two blocks both with the same sound and their types set to music to allow fusing. Then make one of them play at the lowest volume possible with a large bound (or even none), with this the first one will always play, just muted, and when you approach the second block the sound will rarely begin at the start.
