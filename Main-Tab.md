@@ -24,8 +24,7 @@ This opens up the [Condition Tab](https://github.com/SekaiRed/AmbienceBlock/wiki
 ## Using delay
 Only appears when the type is set to ambient.
 Sets whether or not this tile will wait a certain amount of time before playing once.
-This opens up the Delay Tab.
+This opens up the [Delay Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Delay-Tab).
 ## Should fuse
 Only appears when the type is set to music.
 Sets whether or not this tile will fuse with other similar tiles.
-This opens up the Condition Tab.
