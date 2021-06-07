@@ -1,6 +1,4 @@
 * [Home](https://github.com/SekaiRed/AmbienceBlock/wiki/Home)
-### Features
-* [Intro/Outro](https://github.com/SekaiRed/AmbienceBlock/wiki/Intro-Outro)
 ### Tabs
 * [Main Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Main-Tab)
 * [Music Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Music-Tab)
