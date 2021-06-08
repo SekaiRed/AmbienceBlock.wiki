@@ -2,7 +2,7 @@
 ### Tabs
 * [Main Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Main-Tab)
 * [Music Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Music-Tab)
-* [Bounds Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Music-Tab)
+* [Bounds Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Bounds-Tab)
 * [Priority Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Priority-Tab)
 * [Delay Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Delay-Tab)
 * [Condition Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Condition-Tab)
