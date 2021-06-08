@@ -17,3 +17,6 @@ Of course it's easier to just think of it as Capsule shaped.
 ### Cubic
 This bound checks if the player is within the box defined by (X,Y,Z), this means that from the origin to one edge the distance is actually `axis_value/2`.<br />
 _Note : The volume scaling with cubic is particularly inaccurate._
+### None
+This bound always returns true, as a result this block will play as long as it's still loaded in your world.<br />
+_Note : Because of this property, volume scaling will never occur. (It will instead remain fixed at maximum volume.)_
