@@ -10,4 +10,10 @@ _Note : The block's origin is centered inside of it and not at it's BlockPos._
 ### Sphere
 This bound only checks if the player is in the specified radius from the block's origin.
 ### Cylinder
-This bound checks if the player is in the specified radius from the chosen axis and is position on said axis is lower than `origin+length/2` and higher than `origin-length/2`.
+This bound checks if the player is in the specified radius from the chosen axis and their position on said axis is lower than `origin+length/2` and higher than `origin-length/2`.
+### Capsule
+This bound uses the same detection as Cylinder except if the axis position is higher than `origin+length/2` or lower than `origin-length/2`, in which case it's swapped with a Sphere detection located at the tip of the Cylinder.<br />
+Of course it's easier to just think of it as Capsule shaped.
+### Cubic
+This bound checks if the player is within the box defined by (X,Y,Z), this means that from the origin to one edge the distance is actually `axis_value/2`.<br />
+_Note : The volume scaling with cubic is particularly inaccurate._
