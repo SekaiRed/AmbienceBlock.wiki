@@ -1,5 +1,5 @@
 ## Features
-This tab allows you parameters related to delay.</br >
+This tab allows you to edit parameters related to delay.</br >
 Delay always counts down as soon as loaded even when it's not playing, the sound plays when the counter is on 0 and it is able to, otherwise it resets.
 ## Delay
 Delay is randomly chosen between the minimum and maximum.
