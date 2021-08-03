@@ -9,6 +9,7 @@ _Note : The actual origin is shifted by (0.5, 0.5, 0.5) to make up for the block
 ## Space
 Choose whether offset is relative (Rel) to the block or an absolute (Abs) position in the world.
 ## Type
+_Note : All blocks will only play their sound if they're loaded in the player's client even for None Bounds, as a result it will only work up to their render distance._
 ### Sphere
 This bound only checks if the player is in the specified radius from the block's origin.
 ### Cylinder
