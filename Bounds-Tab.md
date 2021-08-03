@@ -5,7 +5,7 @@ Bounds define the block's area where it will play the sound while lowering it's 
 Allows you to change wether or not volume should scale with distance.
 ## Offset
 Allows you to regulate the offset of the block's origin point, cannot be too far from the block itself as it will not play when unloaded.<br />
-_Note : The block's origin is centered inside of it and not at it's BlockPos._
+_Note : The actual origin is shifted by (0.5, 0.5, 0.5) to make up for the block position so keep that in mind if you want a sound to be centered between the edges of two blocks._
 ## Space
 Choose whether offset is relative to the block or an absolute position in the world.
 ## Type
