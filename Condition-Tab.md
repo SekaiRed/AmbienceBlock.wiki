@@ -27,8 +27,6 @@ Returns true if the player's health is equal/above/below the specified value.
 Returns true if the player's hunger is equal/above/below the specified value.
 ### `player.gamemode`
 Returns true if the player's gamemode is equal/unequal the specified type.
-### `player.gamemode`
-Returns true if the player's gamemode is equal/unequal the specified type.
 ### `world.weather`
 Returns true if the world's weather is equal/unequal the specified type.
 ### `world.daytime`
