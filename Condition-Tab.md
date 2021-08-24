@@ -37,4 +37,6 @@ Returns true if the world's block is powered by redstone or not.
 Returns true if the ambience max priority is equal/above/below the specified value on the chosen channel.
 ### `ambience.isplaying`
 Returns true if an ambience with the sound ResourceLocation is being played or not.
-_Note : It actually checks if the id contains the specified string so you could for example only input minecraft to validate any sound in the default domain._
+
+_Note : By default, most text based verification (i.e. : Checking if a block's registry name match "minecraft:stone") will only check if it contains the passed in text parameter, but if you start with `#` then it will check if the text is an absolute match.
+Example : If your text parameter is `stone_bricks` then it will match with `minecraft:stone_bricks` but also `minecraft:end_stone_bricks` even if that's not what you wanted, if you want the condition to be true **only** when the type is `minecraft:stone_bricks` then your parameter must be `#minecraft:stone_bricks`._
