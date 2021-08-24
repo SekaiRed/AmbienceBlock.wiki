@@ -1,6 +1,7 @@
 ## Features
 This tab allows you to edit the conditions.<br />
 When turned on, blocks will only play if all specified conditions are met.
+They are limited in amount in the config by `maxAmountOfConditions`.
 ## Main Window
 You have access to a list of all conditions, you can click to select one and scroll if needed.
 ### Edit
