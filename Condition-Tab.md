@@ -51,7 +51,8 @@ Returns true if the player has been targeted by the relevant entity in the span 
 Can be turned off by configs (`shouldTrackBattles`) for performance and networking reasons, the time cannot exceed `targetCountdownAmount` as the entity stops being tracked past that time.
 It's discouraged to set the time too low as Minecraft will make mobs change target fairly erratically.
 ### `player.entity_in_range`
-Returns true if at least one entity with a matching registry name is found within the specified radius.
+Returns true if at least one entity with a matching registry name is found within the specified range.
+The maximal range is limited in the configs by `maxEntitySearchRange`.
 Maximal radius cannot exceed `maxEntitySearchRange`.
 ### `player.underwater`
 Returns true if the player is considered underwater.
