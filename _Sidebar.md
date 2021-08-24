@@ -8,6 +8,7 @@
 * [Condition Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Condition-Tab)
 * [Misc Tab](https://github.com/SekaiRed/AmbienceBlock/wiki/Misc-Tab)
 ### Misc
+* [Ambience Block Finder](https://github.com/SekaiRed/AmbienceBlock/wiki/Ambience-Block-Finder)
 * [Ambience Compendium](https://github.com/SekaiRed/AmbienceBlock/wiki/Ambience-Compendium)
 * [Fusing](https://github.com/SekaiRed/AmbienceBlock/wiki/Fusing)
 ### Tricks
