@@ -11,7 +11,7 @@
 * [Ambience Block Finder](https://github.com/SekaiRed/AmbienceBlock/wiki/Ambience-Block-Finder)
 * [Ambience Compendium](https://github.com/SekaiRed/AmbienceBlock/wiki/Ambience-Compendium)
 * [Fusing](https://github.com/SekaiRed/AmbienceBlock/wiki/Fusing)
-* [What is next?](https://github.com/SekaiRed/AmbienceBlock/wiki/What-is-next)
+* [What is next?](https://github.com/SekaiRed/AmbienceBlock/wiki/What-is-next%3F)
 ### Tricks
 * [Ambient Alternatives](https://github.com/SekaiRed/AmbienceBlock/wiki/Ambient-Alternatives)
 * [Seamless Music](https://github.com/SekaiRed/AmbienceBlock/wiki/Seamless-Music)
