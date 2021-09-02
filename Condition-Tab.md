@@ -17,6 +17,19 @@ Moves the selected condition down in the list.
 ## Editing GUI
 The edit button let's you change the type of condition being edited, the name of the current one is displayed next to this button.<br />
 The conditions parameters can be changed underneath.
+## Input Fields
+Most text based parameters in conditions use a shared system when checking if a string matches.
+### Absolute Selection (#)
+Putting the character `#` in front of a word ensures that it checks if the string matches the entirety of the compared string, without this symbol it just checks if it is contained within it.
+<br />_Ex : `#minecraft:prismarine` will only return true for Prismarine Blocks but `minecraft:prismarine` will return true for Prismarine bricks too. (minecraft:prismarine_bricks)_
+### Inversion (-)
+Putting the character `-` in front of a word will invert the output, so if it's contained within the checked field it will return false.
+<br />It can work with Absolute Selection by typing `#-<word>` in this order.
+### Or (!)
+Splitting entries with the character `!` means they will be checked separately and if at least one of them returns true the whole condition succeeds.
+### And (/)
+Splitting entries with the character `/` means they will be checked separately and if all of them return true the whole condition succeeds.
+<br />_Or takes priority over And, so all Or are separated and then each And are checked to see if any of the Or worked._
 ## Conditions
 ### `always_true`
 Always returns true.
@@ -72,6 +85,3 @@ Returns true if an ambience with the sound ResourceLocation is being played or n
 ### `ambience.amount`
 Compare the amount of matching playing ambience sources to a specified value.
 The source of the condition will not count itself.
-
-_Note : By default, most text based verification (i.e. : Checking if a block's registry name match "minecraft:stone") will only check if it contains the passed in text parameter, an empty text field always works, but if you start with `#` then it will check if the text is an absolute match.
-Example : If your text parameter is `stone_bricks` then it will match with `minecraft:stone_bricks` but also `minecraft:end_stone_bricks` even if that's not what you wanted, if you want the condition to be true **only** when the type is `minecraft:stone_bricks` then your parameter must be `#minecraft:stone_bricks`._
