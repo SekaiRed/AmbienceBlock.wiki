@@ -6,4 +6,4 @@ Because of my studies I have less and less free time, so 1.3.0 was kinda rushed 
 * Client side compendium on top of the regular world sided one, so you can play sounds depending on conditions whenever you want.
 * `Allow reprise` to let a fading out sound resume where it is instead of waiting to fade out before starting to play again.
 * There are some issues with the JSON loading method I use that I need to fix, I will try to as fast as I can but if you encounter any issues you can delete the `compendium.json` file.
-* And of course porting 1.3.0 to Minecraft 1.12.2.
+* Porting the mod to fabric and the most recent version of Minecraft
