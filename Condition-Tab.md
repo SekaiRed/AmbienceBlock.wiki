@@ -57,6 +57,11 @@ Returns true if the player's hunger is equal/above/below the specified value.
 Returns true if the player's gamemode is equal/unequal the specified type.
 ### `player.biome`
 Returns true if the player is within the specified biome.
+### `player.structure`
+Returns true if the player is within the specified structure with range enlarging the intersection bounding box.
+`Full?` allows you to either detect when you're within the bounding box of the entire structure or just within the pieces that make it up.
+_Ex : To avoid detecting mineshafts from random caverns, having the cond set to not full will let you only detect when you're within one of it's hallways and not just the general bounds it spawned in._
+_Villages on the other hand won't detect you inside of it until you're in one of the houses so using full is preferable, experiment and see what works best in your situation._
 ### `player.dimension`
 Returns true if the player is within the specified dimension.
 ### `player.in_battle`
@@ -69,6 +74,9 @@ The maximal range is limited in the configs by `maxEntitySearchRange`.
 Maximal radius cannot exceed `maxEntitySearchRange`.
 ### `player.underwater`
 Returns true if the player is considered underwater.
+### `player.luminosity`
+Returns true if the light level of the block at the player's feet is equal/above/below the specified value.
+_Range : 0 to 15_
 ### `world.weather`
 Returns true if the world's weather is equal/unequal the specified type.
 ### `world.daytime`
@@ -85,3 +93,5 @@ Returns true if an ambience with the sound ResourceLocation is being played or n
 ### `ambience.amount`
 Compare the amount of matching playing ambience sources to a specified value.
 The source of the condition will not count itself.
+### `sound.isplaying`
+Check if there's at least one sound with the same name playing.
