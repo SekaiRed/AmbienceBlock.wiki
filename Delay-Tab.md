@@ -8,6 +8,6 @@ Changes the volume randomly between `volume - min` and `volume + max` when the s
 ## Random Pitch
 Changes the pitch randomly between `pitch - min` and `pitch + max` when the sound begins playing.
 ## Plays over itself
-Usually the counter trigger is ignored if another sound is still playing, using this turns off this check and play the sound of each other.
+Usually the counter trigger is ignored if another sound is still playing, using this turns off this check and play the sound over each other.
 ## Stop previous
 Only usable with the previous option, when a new sound begins it ends the preceding one.
