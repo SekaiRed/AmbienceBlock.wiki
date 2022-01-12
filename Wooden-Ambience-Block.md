@@ -1,0 +1,1 @@
+This special variant of the Ambience Block can be interacted with in survival like a crafting table, it's crafting recipe by default is one jukebox surrounded by wooden planks.
